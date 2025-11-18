@@ -1,0 +1,395 @@
+body {
+    margin: 0;
+    background-color: #EEEDE7;
+}
+
+
+/*--------------------------------
+header-style-start
+------------------------------------- */
+
+/* -------------
+nav-bar
+--------------- */
+.header-main {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #EEEDE7;
+
+}
+
+.logo-name {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.nav-bar ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-weight: 700;
+    color: #503217;
+}
+
+/*--------------------
+ banner-site
+ --------------------- */
+.banner-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-left: 100px;
+    padding-right: 100px;
+    gap: 30px;
+    background-color: #E8E6DE;
+
+}
+
+.banner-paragraph h1 {
+    color: #503217;
+    font-size: 80px;
+    margin-bottom: 0;
+}
+
+.banner-paragraph p {
+    color: #8F7D6A;
+    font-size: 18px;
+}
+
+.btn {
+    display: flex;
+    align-items: center;
+    background-color: #503217;
+    padding: 20px;
+    font-size: 18px;
+    color: aliceblue;
+    gap: 10px;
+    align-items: center;
+    border-radius: 10px;
+    border: none;
+}
+
+.btn:hover {
+    padding: 25px;
+    font-size: 20px;
+
+}
+
+.banner-image img {
+    width: 100%;
+
+}
+
+/*------------------------------------
+header-style-end
+------------------------------------- */
+
+/*-----------------------------------
+main-style-start
+------------------------------------- */
+
+/* <!-- Shop-by-Category-Section --> */
+.shop-Category {
+    text-align: center;
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+
+.shop-Category h1 {
+    font-size: 48px;
+    color: #503217;
+}
+
+.category-layer {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    padding: 60px 100px;
+}
+
+.layer {
+    width: 191px;
+    border-radius: 10px;
+    padding: 20px;
+    gap: 10px;
+    background-color: #EEEDE7;
+    border: 2px solid #8F7D6A1A;
+}
+
+.layer h3 {
+    font-size: 18px;
+    text-align: center;
+    color: #503217;
+
+}
+
+.layer p {
+    font-size: 16px;
+    color: #8F7D6A;
+    text-align: center;
+}
+
+.layer img {
+    padding-left: 10px;
+    align-items: center;
+}
+
+/*------------------- 
+card-layer
+------------------- */
+.card-layer {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-left: 100px;
+    padding-right: 100px;
+    margin-top: 50px;
+}
+
+.card-container {
+    position: relative;
+}
+
+.card {
+    display: flex;
+    position: relative;
+    align-items: center;
+    text-align: start;
+    gap: 15px;
+    padding: 20px;
+    width: 310px;
+    border-radius: 10px;
+    background-color: #F2F2F2;
+
+
+}
+
+.card p {
+    color: #8F7D6A;
+    border-bottom: 1px solid #8F7D6A;
+
+}
+
+.deal {
+    position: absolute;
+    top: 10px;
+    left: 17px;
+    padding: 5px 10px;
+    border-radius: 10px;
+    background-color: #D3744A;
+    text-align: center;
+    display: flex;
+    width: 62px;
+    height: 20px;
+    font-size: 16px;
+    align-items: center;
+    justify-content: center;
+}
+
+.deal p {
+    color: white;
+    text-align: center;
+}
+
+/* --------------------
+Latest health product section
+----------------------- */
+.health-container {
+
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+
+.health-container h1 {
+    font-size: 48px;
+    color: #503217;
+    text-align: center;
+    margin-bottom: 70px;
+}
+
+
+.product-layer {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    align-items: center;
+
+}
+
+.products {
+    position: relative;
+    display: flex;
+    align-items: center;
+
+}
+
+.product img {
+    background-color: #F2F2F2;
+    padding: 10px 50px;
+    border-radius: 10px;
+    height: 218px;
+
+
+}
+
+.product h3 {
+
+    font-size: 24px;
+    color: #503217;
+    margin-bottom: 8px;
+
+}
+
+.product p {
+
+    font-size: 16px;
+    color: #8F7D6A;
+    margin-top: 0;
+
+
+
+}
+
+.save-tag {
+    position: absolute;
+    top: 16px;
+    left: 10px;
+    border-radius: 10px;
+    background-color: #D3744A;
+    width: 37px;
+    height: 23px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    font-size: 12px;
+    justify-content: center;
+    color: white;
+}
+
+.save-tag-1 {
+    position: absolute;
+    top: 16px;
+    left: 10px;
+    border-radius: 10px;
+    background-color: #D3744A;
+    width: 75px;
+    height: 23px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    font-size: 12px;
+    justify-content: center;
+    color: white;
+}
+
+/* --------------------
+happy section
+------------------------- */
+.happy-section h1 {
+    text-align: center;
+}
+
+.happy-client {
+    padding: 30px 50px;
+    height: 233px;
+    background-color: #F2F2F2;
+    border-radius: 10px;
+    margin: 75px 115px 50px 115px;
+
+}
+
+.happy-client p {
+    text-align: center;
+    color: #8F7D6A;
+    font-size: 18px;
+}
+
+.client-layer {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    margin-bottom: 100px;
+}
+
+.client {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.client img {
+    border-radius: 100%;
+}
+
+.client-name h4 {
+    font-size: 18px;
+    color: #503217;
+    margin-bottom: 0;
+}
+
+.client-name p {
+    font-size: 14px;
+    color: #8F7D6A;
+    margin-top: 0;
+}
+
+
+/*------------------------------------
+main-style-end
+------------------------------------- */
+
+
+/*------------------------------------
+footer-style-start
+------------------------------------- */
+.footer-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+    padding: 80px 150px;
+}
+.footer-layer h4{
+    font-size: #503217;
+    font-size: 24px;
+}
+
+.footer-layer p {
+    color: #8F7D6A;
+    font-size: 18px;
+}
+
+.footer-2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.footer-3 {
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+
+}
+.footer-icon{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.last-footer p{
+   
+    margin-bottom: 0;
+    font-size: 18px;
+    color: #503217;
+    text-align: center;
+    font-weight: bold;
+    padding-bottom: 18px;
+}
+.last-footer a{
+    color: inherit;
+}
